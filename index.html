@@ -120,7 +120,7 @@
         codeBlocks.push('<span class="wa-code">' + sym('`') + t + sym('`') + '</span>');
         return id;
       });
-      html = html.replace(/\*([^*\n]+)\*/g, (_, t) => '<span class="wa-italicbold">' + sym('*') + t + sym('*') + '</span>');
+      html = html.replace(/\*([^*\n]+)\*/g, (_, t) => '<span class="wa-italic">' + sym('*') + t + sym('*') + '</span>');
       html = html.replace(/_([^_\n]+)_/g, (_, t) => '<span class="wa-italic">' + sym('_') + t + sym('_') + '</span>');
       html = html.replace(/~([^~\n]+)~/g, (_, t) => '<span class="wa-strike">' + sym('~') + t + sym('~') + '</span>');
       html = html.replace(/^(&gt; )(.*)$/gm, (_, q, t) => '<span class="wa-quote">' + sym(q) + t + '</span>');
