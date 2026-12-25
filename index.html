@@ -331,11 +331,9 @@
       const codeBlocks = new Array();
       html = html.replace(/`([^`\n]+)`/g, (_, t) => {
         const id = '\u0000CODE' + codeBlocks.length + '\u0000';
-        codeBlocks.push('<span class="wa-code">' + sym('`') + t + sym('`') + '</span>');
+        codeBlocks.push('<span class="-code">' + sym('`') + t + sym('`') + '</span>');
         return id;
       });
-
-      title="Bold" = (**) + t + sym('**')'
       html = html.replace(/\*([^*\n]+)\*/g, (_, t) => '<span class="sans italic">' + sym('*') + t + sym('*') + '</span>');
       html = html.replace(/_([^_\n]+)_/g, (_, t) => '<span class="italic">' + sym('_') + t + sym('_') + '</span>');
       html = html.replace(/~([^~\n]+)~/g, (_, t) => '<span class="strike">' + sym('~') + t + sym('~') + '</span>');
