@@ -2,14 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Character.ai Style Pill Toolbar</title>
+  <title>Public Sans Italic Pill Toolbar</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0;
       background-color: #131316;
       color: #ffffff;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: 'Public Sans', sans-serif;
       padding: 60px 20px 20px 20px;
     }
     .editor-wrapper {
@@ -27,7 +30,7 @@
       color: #f4f4f5;
       border: 1px solid #2e2e36;
       border-radius: 12px;
-      font-family: inherit;
+      font-family: 'Public Sans', sans-serif;
       font-size: 15px;
       line-height: 1.5;
       white-space: pre-wrap;
@@ -41,7 +44,7 @@
       pointer-events: none;
     }
 
-    /* Character.ai-style formatting */
+    /* Formatting Styles */
     .md-sym {
       color: #52525b;
       font-weight: normal;
@@ -49,7 +52,7 @@
       text-decoration: none;
     }
     .wa-italic {
-      font-family: inherit;
+      font-family: 'Public Sans', sans-serif;
       font-style: italic;
       color: #a1a1aa;
     }
@@ -163,7 +166,7 @@
     // Double asterisks for Bold (**text**)
     html = html.replace(/\*\*([^*\n]+)\*\*/g, (_, t) => '<span class="wa-bold">' + sym('**') + t + sym('**') + '</span>');
 
-    // Single asterisks for Character.ai-style sans italic (*dajkd*)
+    // Single asterisks for Public Sans italic (*dajkd*)
     html = html.replace(/(?<!\*)\*([^*\n]+)\*(?!\*)/g, (_, t) => '<span class="wa-italic">' + sym('*') + t + sym('*') + '</span>');
 
     // Underscores also supported for italic (_text_)
