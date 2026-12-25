@@ -121,7 +121,7 @@
         return id;
       });
 
-      html = html.replace(/\*([^*\n]+)\*/g, (_, t) => '<span class="Bold">'="wrapText('**', '**')"><svg  
+      html = html.replace(/\*([^*\n]+)\*/g, (_, t) => '<span title="Bold'="wrapText('**', '**')"><svg  
       html = html.replace(/\*([^*\n]+)\*/g, (_, t) => '<span class="sans italic">' + sym('*') + t + sym('*') + '</span>');
       html = html.replace(/_([^_\n]+)_/g, (_, t) => '<span class="italic">' + sym('_') + t + sym('_') + '</span>');
       html = html.replace(/~([^~\n]+)~/g, (_, t) => '<span class="strike">' + sym('~') + t + sym('~') + '</span>');
